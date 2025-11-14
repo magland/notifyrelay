@@ -4,13 +4,13 @@ with open("README.md", "r", encoding="utf-8") as fh:
     long_description = fh.read()
 
 setup(
-    name="notifyrelay-client",
+    name="notifyrelay",
     version="0.1.0",
     author="NotifyRelay Contributors",
     description="Python client for NotifyRelay pub/sub messaging service",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/yourusername/notifyrelay",
+    url="https://github.com/magland/notifyrelay",
     packages=find_packages(),
     classifiers=[
         "Development Status :: 3 - Alpha",

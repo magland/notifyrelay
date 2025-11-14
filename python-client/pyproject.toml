@@ -3,7 +3,7 @@ requires = ["setuptools>=45", "wheel", "setuptools_scm>=6.2"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "notifyrelay-client"
+name = "notifyrelay"
 version = "0.1.0"
 description = "Python client for NotifyRelay pub/sub messaging service"
 readme = "README.md"
@@ -34,4 +34,4 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/notifyrelay"
+Homepage = "https://github.com/magland/notifyrelay"

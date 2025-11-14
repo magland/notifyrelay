@@ -247,6 +247,14 @@ Health check and status endpoint.
      -H "Content-Type: application/json" \
      -d '{"topic":"test","message":"Hello from Heroku!"}'
    ```
+   
+   Expected response:
+   ```json
+   {
+     "success": true,
+     "messageId": "..."
+   }
+   ```
 
 3. **Test subscribe** - Poll for messages:
    ```bash

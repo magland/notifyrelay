@@ -1,1 +1,1 @@
-# Tests for notifyrelay-client
+# Tests for notifyrelay

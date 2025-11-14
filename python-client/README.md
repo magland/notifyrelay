@@ -1,6 +1,6 @@
 # NotifyRelay Python Client
 
-A Python client library for the [NotifyRelay](https://github.com/yourusername/notifyrelay) pub/sub messaging service. Provides a queue-based message retrieval system with background polling for seamless integration into Python applications.
+A Python client library for the [NotifyRelay](https://github.com/magland/notifyrelay) pub/sub messaging service. Provides a queue-based message retrieval system with background polling for seamless integration into Python applications.
 
 ## Features
 
@@ -24,7 +24,7 @@ pip install -e .
 ### From PyPI (when published)
 
 ```bash
-pip install notifyrelay-client
+pip install notifyrelay
 ```
 
 ## Quick Start
@@ -261,3 +261,34 @@ MIT License - see LICENSE file for details.
 ## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
+
+## Deploying to PyPI
+
+For maintainers, to publish a new version to PyPI:
+
+1. **Update version**: Increment the version number in both `setup.py` and `pyproject.toml`
+
+2. **Install build tools** (if not already installed):
+   ```bash
+   pip install --upgrade build twine
+   ```
+
+3. **Build the distribution packages**:
+   ```bash
+   cd python-client
+   python -m build
+   ```
+
+4. **Upload to PyPI**:
+   ```bash
+   python -m twine upload dist/*
+   ```
+   
+   You will be prompted for your PyPI username and password (or API token).
+
+5. **Verify the upload**: Check https://pypi.org/project/notifyrelay/ to confirm the new version is available
+
+**Note**: Make sure to clean the `dist/` directory between releases to avoid uploading old versions:
+```bash
+rm -rf dist/
+```
