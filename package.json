@@ -1,0 +1,25 @@
+{
+  "name": "notifyrelay",
+  "version": "1.0.0",
+  "description": "Simple pub/sub messaging service for Cloudflare Workers and Python clients",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test:server": "node start-test-server.js",
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "pubsub",
+    "messaging",
+    "long-polling"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
